@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数控车床招投标商机查询"
+display_name_en: "CNC Lathe Tender Opportunity Search"
+short_description: "发现数控车床招投标线索并依据公告核验"
+description: "查询数控车床招投标公告，区分整机、配件和运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $cnc-lathe-procurement-radar 查找数控车床招投标线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天数控车床采购公告，先看第1页。"
+  - "查江苏数控车床项目，区分整机、配件和运维。"
+  - "分析近6个月数控车床采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide CNC lathe procurement notices from the past 30 days, starting with page one."
+  - "Find CNC lathe projects in Jiangsu, distinguishing machines, parts and maintenance."
+  - "Analyze the regional distribution of CNC lathe procurement notices over six months, stating sample limits."
+interface:
+  display_name: "数控车床招投标商机查询"
+  short_description: "发现数控车床招投标线索并依据公告核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $cnc-lathe-procurement-radar 查找数控车床招投标线索。"
